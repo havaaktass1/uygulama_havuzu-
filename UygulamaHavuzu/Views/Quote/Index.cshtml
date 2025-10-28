@@ -1,0 +1,46 @@
+@{
+    ViewData["Title"] = "Random Quotes App";
+}
+
+<div style="width: 350px; background-color: #7a94ac; padding: 20px; border-radius: 10px; box-shadow: 6px 6px 20px #444; margin: auto;">
+    <h4 style="text-align: center; color: white;">Random Quotes App</h4>
+
+    <div id="quoteBox" style="background-color: white; padding: 15px; border: 2px solid #ffb6c1; border-radius: 10px; min-height: 100px; margin-top: 15px;">
+        <p id="quoteText" style="color: #d63384;">Loading...</p>
+        <strong id="quoteAuthor" style="color: #000;"></strong>
+    </div>
+
+    <div style="margin-top: 15px; display: flex; justify-content: center; gap: 10px;">
+        <button id="newQuote" style="padding: 5px 10px;">🔁</button>
+        <a id="tweetBtn" target="_blank" style="padding: 5px 10px; background-color: white; border-radius: 5px;">𝗫</a>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script>
+        function getQuote() {
+            $.ajax({
+                url: "/api/QuoteApi",
+                method: "GET",
+                success: function (data) {
+                    $("#quoteText").text(data.text);
+                    $("#quoteAuthor").text(data.yazar);
+                    $("#tweetBtn").attr("href", "https://twitter.com/intent/tweet?hashtags=Yazılım&text=" +
+                        encodeURIComponent(data.text + " - " + data.yazar));
+                },
+                error: function () {
+                    alert("Özlü söz yüklenemedi.");
+                }
+            });
+        }
+
+        $(document).ready(function () {
+            getQuote();
+
+            $("#newQuote").click(function () {
+                getQuote();
+            });
+        });
+    </script>
+}

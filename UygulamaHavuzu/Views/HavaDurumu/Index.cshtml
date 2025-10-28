@@ -1,0 +1,90 @@
+@{
+    ViewData["Title"] = "Hava Durumu";
+}
+
+<h2 class="text-center my-4">Hava Durumu Uygulaması</h2>
+
+<!-- Arama alanı -->
+<div class="text-center">
+    <input type="text" id="sehirAlani" placeholder="Şehir giriniz" />
+    <button id="aramaButonu">Ara</button>
+</div>
+
+<!-- Dinamik kart alanı (arama sonrası dolacak) -->
+<div id="havaKartAlani" class="mt-4"></div>
+
+<!-- Sabit şehirler için kartlar -->
+<div class="d-flex flex-wrap justify-content-center gap-3">
+    @if (ViewBag.SabitSehirler != null)
+    {
+        foreach (var kart in (List<UygulamaHavuzu.Domain.Entities.HavaDurumuModel>)ViewBag.SabitSehirler)
+        {
+            <div class="hava-karti p-3">
+                <h3>@kart.SehirAdi (@kart.UlkeKodu)</h3>
+                <h4>@Math.Round(kart.Sicaklik)°C - @kart.Aciklama</h4>
+                <img src="https://openweathermap.org/img/wn/@kart.IkonKodu@@2x.png" alt="Hava" width="80" height="80" />
+                <p>💨 Rüzgar: @kart.RuzgarHizi m/s</p>
+                <p>💧 Nem: @kart.Nem%</p>
+                <p>☀️ Gündoğumu: @kart.Gundogumu.ToShortTimeString()</p>
+            </div>
+        }
+    }
+</div>
+
+<style>
+    .hava-karti {
+        background-color: #fefefe;
+        color: #333;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 15px;
+        width: 280px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease;
+    }
+    .hava-karti:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+    input, button {
+        padding: 10px 15px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        margin: 10px 5px;
+        font-size: 1rem;
+    }
+    button {
+        cursor: pointer;
+        background-color: #3498db;
+        color: white;
+        border: none;
+    }
+    button:hover {
+        background-color: #2980b9;
+    }
+    @@media (max-width: 600px) {
+        .hava-karti {
+            width: 90%;
+            margin: 10px auto;
+        }
+    }
+</style>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $('#aramaButonu').click(function () {
+            var sehir = $('#sehirAlani').val().trim();
+            if (!sehir) {
+                alert('Lütfen bir şehir adı giriniz.');
+                return;
+            }
+            $.post('/HavaDurumu/HavaGetir', { sehir: sehir }, function (veri) {
+                $('#havaKartAlani').html(veri);
+            }).fail(function() {
+                alert('Hava durumu verisi alınırken bir hata oluştu.');
+            });
+        });
+    </script>
+}

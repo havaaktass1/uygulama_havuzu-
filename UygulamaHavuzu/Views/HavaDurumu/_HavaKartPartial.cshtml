@@ -1,0 +1,10 @@
+@model UygulamaHavuzu.Domain.Entities.HavaDurumuModel
+
+<div class="hava-karti p-3 m-2" style="background-color:#fefefe; color:#333; border-radius:15px; width:280px; text-align:center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    <h3>@Model.SehirAdi (@Model.UlkeKodu)</h3>
+    <h4>@Math.Round(Model.Sicaklik)°C - @Model.Aciklama</h4>
+    <img src="https://openweathermap.org/img/wn/@Model.IkonKodu@@2x.png" alt="Durum İkonu" width="80" height="80" />
+    <p>💨 Rüzgar Hızı: @Model.RuzgarHizi m/s</p>
+    <p>💧 Nem Oranı: @Model.Nem%</p>
+    <p>☀️ Gündoğumu: @Model.Gundogumu.ToShortTimeString()</p>
+</div> 

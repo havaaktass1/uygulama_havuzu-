@@ -1,0 +1,127 @@
+<style>
+  html, body {
+    height: 100%;
+    margin: 0;
+    background-color: #a9a9a9; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  form {
+    background-color: white;
+    padding: 30px 35px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 320px;
+    box-sizing: border-box;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #222;
+  }
+
+  /* Hata mesajı */
+  p[style] {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #d93025; /* kırmızı */
+  }
+
+  label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px 8px;
+    border: 1.5px solid #aaa;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+  }
+
+  input[type="text"]:focus,
+  input[type="password"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 0.15rem rgba(0, 123, 255, 0.25);
+  }
+
+  button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px 0;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #0056b3;
+  }
+
+  p {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #444;
+    text-align: center;
+  }
+
+  p a {
+    color: #007bff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  p a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+
+@{
+  ViewData["Title"] = "Kayıt Ol";
+  Layout = null;
+}
+
+<form asp-action="Register" method="post">
+  <h2>Kayıt Ol</h2>
+
+  @if (ViewBag.Hata != null)
+  {
+    <p style="color:red;">@ViewBag.Hata</p>
+  }
+
+  @if (ViewBag.Mesaj != null)
+  {
+    <p style="color:green;">@ViewBag.Mesaj</p>
+  }
+
+  <div>
+    <label for="username">Kullanıcı Adı</label><br />
+    <input type="text" id="username" name="username" required />
+  </div>
+  <div>
+    <label for="password">Şifre</label><br />
+    <input type="password" id="password" name="password" required />
+  </div>
+  <button type="submit">Kayıt Ol</button>
+
+  <p>Zaten üye misin? <a asp-controller="User" asp-action="Login">Giriş Yap</a></p>
+</form>

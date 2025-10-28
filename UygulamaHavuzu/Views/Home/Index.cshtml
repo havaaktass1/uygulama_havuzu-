@@ -1,0 +1,40 @@
+﻿
+@model List<UygulamaHavuzu.Domain.Entities.AppModel>
+
+@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<h2 class="text-center my-4">SBB Yazılım Şube Müdürlüğü - APP Container</h2>
+
+<div class="card-container">
+    @foreach (var app in Model)
+    {
+        <div class="card card-custom"
+             style="background-color:@app.BackgroundColor;">
+            <div class="card-body">
+                <div style="font-size: 50px; color:@app.TextColor;">@app.Icon</div>
+                <h5 class="card-title mt-3" style="color:@app.TextColor;">@app.Name</h5>
+                <p class="card-text" style="color:@app.TextColor;">@app.Description</p>
+            </div>
+            <div class="card-button">
+                @if (app.Name == "Weather App")
+                {
+                    <a href="@app.Route"
+                       class="btn"
+                       style="background-color:@app.TextColor; color:black;">
+                        Uygulamaya Git
+                    </a>
+                }
+                else
+                {
+                    <a href="@app.Route"
+                       class="btn"
+                       style="background-color:@app.TextColor; color:white;">
+                        Uygulamaya Git
+                    </a>
+                }
+            </div>
+        </div>
+    }
+</div>

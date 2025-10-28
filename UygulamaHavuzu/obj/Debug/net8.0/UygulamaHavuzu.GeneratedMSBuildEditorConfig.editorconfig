@@ -1,0 +1,83 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = UygulamaHavuzu
+build_property.RootNamespace = UygulamaHavuzu
+build_property.ProjectDir = /Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu
+build_property._RazorSourceGeneratorDebug = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/BMI/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQk1JL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/HavaDurumu/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSGF2YUR1cnVtdS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/HavaDurumu/_HavaKartPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSGF2YUR1cnVtdS9fSGF2YUthcnRQYXJ0aWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Quote/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUXVvdGUvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Todo/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVG9kby9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/User/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlci9Mb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/User/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlci9SZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/User/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVXNlci9TdWNjZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Vki/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmtpL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-bk1rmuuhpy

@@ -1,0 +1,180 @@
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+body {
+  /* Mavi - yeşil arasında yatay geçişli arka plan */
+  background: linear-gradient(90deg, #1e90ff, #3cb371);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Form kapsayıcı */
+form {
+  background-color: #fff; /* Beyaz arka plan */
+  padding: 30px 35px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 320px;
+  box-sizing: border-box;
+}
+
+/* Başlık */
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* Hata mesajı */
+p[style] {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #d93025; /* Kırmızı hata rengi */
+}
+
+/* Etiketler */
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Input alanları */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 8px;
+  border: 1.5px solid #aaa;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 0.15rem rgba(0, 123, 255, 0.25);
+}
+
+/* Buton */
+button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px 0;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover,
+button:focus {
+  background-color: #0056b3;
+  outline: none;
+}
+
+/* Alt metin */
+p {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #444;
+  text-align: center;
+}
+
+/* Linkler */
+p a {
+  color: #007bff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: text-decoration 0.3s ease;
+}
+
+p a:hover,
+p a:focus {
+  text-decoration: underline;
+}
+
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 24px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.card-custom {
+  width: 260px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 12px;
+  color: white;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+}
+
+.card-custom:hover {
+  transform: scale(1.03);
+}
+
+.card-body {
+  flex-grow: 1;
+}
+
+.card-title {
+  color: #000; /* Uygulama ismi siyah */
+}
+
+.card-text {
+  color: #f1f1f1; /* Açıklama yazısı açık gri, isteğe göre değişir */
+}
+
+.card-button {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.card-button .btn {
+  background-color: #ffc107; /* Sarı buton */
+  color: #000; /* Yazısı siyah */
+  font-weight: 600;
+  border: none;
+}
+
+.card-button .btn:hover {
+  background-color: #e0a800; /* Hover rengi */
+}
+

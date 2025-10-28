@@ -1,0 +1,17 @@
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/bin/Debug/net8.0/UygulamaHavuzu.Infrastructure.deps.json
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/bin/Debug/net8.0/UygulamaHavuzu.Infrastructure.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/bin/Debug/net8.0/UygulamaHavuzu.Infrastructure.pdb
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/bin/Debug/net8.0/UygulamaHavuzu.Application.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/bin/Debug/net8.0/UygulamaHavuzu.Domain.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/bin/Debug/net8.0/UygulamaHavuzu.Application.pdb
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/bin/Debug/net8.0/UygulamaHavuzu.Domain.pdb
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/UygulamaHavuzu.Infrastructure.csproj.AssemblyReference.cache
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/UygulamaHavuzu.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/UygulamaHavuzu.Infrastructure.AssemblyInfoInputs.cache
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/UygulamaHavuzu.Infrastructure.AssemblyInfo.cs
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/UygulamaHavuzu.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/Uygulama.DB43B4B3.Up2Date
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/UygulamaHavuzu.Infrastructure.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/refint/UygulamaHavuzu.Infrastructure.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/UygulamaHavuzu.Infrastructure.pdb
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Infrastructure/obj/Debug/net8.0/ref/UygulamaHavuzu.Infrastructure.dll

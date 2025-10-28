@@ -1,0 +1,11 @@
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/bin/Debug/net8.0/UygulamaHavuzu.Domain.deps.json
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/bin/Debug/net8.0/UygulamaHavuzu.Domain.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/bin/Debug/net8.0/UygulamaHavuzu.Domain.pdb
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/UygulamaHavuzu.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/UygulamaHavuzu.Domain.AssemblyInfoInputs.cache
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/UygulamaHavuzu.Domain.AssemblyInfo.cs
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/UygulamaHavuzu.Domain.csproj.CoreCompileInputs.cache
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/UygulamaHavuzu.Domain.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/refint/UygulamaHavuzu.Domain.dll
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/UygulamaHavuzu.Domain.pdb
+/Users/elifhavaaktas/RiderProjects/UygulamaHavuzu/UygulamaHavuzu.Domain/obj/Debug/net8.0/ref/UygulamaHavuzu.Domain.dll
